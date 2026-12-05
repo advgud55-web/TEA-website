@@ -8,24 +8,24 @@
 </head>
 <body>
   <header class="header">
-  <div class="wrap container" style="align-items:center;gap:16px">
-    <a class="logo" aria-label="Tshenzhelani Environmental Ambassador" href="index.html" style="display:flex;align-items:center;text-decoration:none">
-      <img id="site-logo" src="TEA logo.png" alt="Tshenzhelani Environmental Ambassador logo">
-      <div style="margin-left:14px;line-height:1">
-        <div class="title">Tshenzhelani Environmental Ambassador</div>
-        <div class="tagline">Community-led conservation in Vhembe</div>
-      </div>
-    </a>
+    <div class="wrap container header-inner">
+      <a class="logo" aria-label="Tshenzhelani Environmental Ambassador" href="index.html">
+        <img id="site-logo" src="TEA logo.png" alt="Tshenzhelani Environmental Ambassador logo">
+        <div class="brand-text">
+          <div class="title">Tshenzhelani Environmental Ambassador</div>
+          <div class="tagline">Community-led conservation in Vhembe</div>
+        </div>
+      </a>
 
-    <nav aria-label="Main navigation" style="margin-left:auto">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="programs.html">Programs</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
 
   <main class="container">
@@ -47,18 +47,29 @@
 
       <h3 style="margin-top:18px">Members & Governance</h3>
       <p>TEA operates under community leadership with an advisory committee and volunteers. Governance documents are kept internally; identity numbers and signatures are not published on the public site.</p>
-
-      <table class="table" aria-label="Members table">
-        <thead><tr><th>Name</th><th>Position</th><th>Contact</th></tr></thead>
-        <tbody>
-          <tr><td>Munzhelele Fhatuwani Mathews</td><td>Chairperson</td><td><a href="mailto:matthewsfm@gmail.com" class="footer-link">matthewsfm@gmail.com</a></td></tr>
-          <tr><td>Munzhelele Gudani Advice</td><td>Deputy Chairperson</td><td><a href="mailto:matthewsfm@gmail.com" class="footer-link">advorigudpin55gmail.com</a></td></tr>
-          <tr><td>Muswiphana Khumbudzo Elminah</td><td>Secretary</td><td>-</td></tr>
-          <tr><td>Mpondo Phindulo</td><td>Deputy Secretary</td><td>-</td></tr>
-          <tr><td>Khwareli Ropfa Meltonian</td><td>Treasurer</td><td>-</td></tr>
-          <tr><td>Siwada Charles</td><td>Additional Member</td><td>-</td></tr>
-        </tbody>
-      </table>
+      <div class="card" style="display:flex;gap:14px;align-items:center">
+        <table class="table" aria-label="Members table">
+          <thead><tr><th>Name</th><th>Position</th><th>Contact</th></tr></thead>
+          <tbody>
+            <tr><td>Munzhelele Fhatuwani Mathews</td><td>Chairperson</td><td><a href="mailto:matthewsfm@gmail.com" class="social-link footer-email" aria-label="Email Tshenzhelani">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" fill="#ffffff"/>
+              </svg>
+              <span style="margin-left:6px;color:#188423"></span>
+            </a></td></tr>
+            <tr><td>Munzhelele Gudani Advice</td><td>Deputy Chairperson</td><td><a href="mailto:advorigudpin55@gmail.com" class="social-link footer-email" aria-label="Email Tshenzhelani">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" fill="#ffffff"/>
+              </svg>
+              <span style="margin-left:6px;color:#188423"></span>
+            </a></td></tr>
+            <tr><td>Muswiphana Khumbudzo Elminah</td><td>Secretary</td><td>-</td></tr>
+            <tr><td>Mpondo Phindulo</td><td>Deputy Secretary</td><td>-</td></tr>
+            <tr><td>Khwareli Ropfa Meltonian</td><td>Treasurer</td><td>-</td></tr>
+            <tr><td>Siwada Charles</td><td>Additional Member</td><td>-</td></tr>
+          </tbody>
+        </table>
+      </div>
     </section>
   </main>
 
